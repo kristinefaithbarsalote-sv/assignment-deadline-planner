@@ -125,25 +125,6 @@ Assignments are saved with **Hive** in a box named `tasks`. Each assignment is s
 | cupertino_icons, material_ui | Declared in `pubspec.yaml` (the screens use Flutter's built-in Material widgets and icons) |
 | flutter_lints | Code style checks (development only) |
 
-## AI disclosure
-
-[Fill in. Example: "We used an AI assistant, Claude by Anthropic, to help generate and debug parts of the source code, the proposal, and the presentation script. We reviewed the code, tested the app, and can explain how it works. The parts we wrote or changed ourselves are: ..."]
-
-## Team
-
-| Member | Role |
-| --- | --- |
-| [Member 1] | [For example: UI design, Figma, screens] |
-| [Member 2] | [For example: storage, validation, notifications, testing] |
-
-Figma wireframes: [paste link]
-
-## Testing
-
-Test cases, results, and the user manual with screenshots: [add the link or file name].
-
-Tested on: Infinix Hot 30 Play (Android 13) and Google Chrome.
-
 ## Limitations and future work
 
 - No login or cloud sync, so data stays on one device.
